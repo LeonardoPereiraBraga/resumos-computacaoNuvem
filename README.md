@@ -1,4 +1,4 @@
-# resumos-computacaoNuvem
+# Resumos de Computação Nuvem
 ## Primeira Aula 03/03/2026
 Na aula, realizamos uma ambientação no portal da Microsoft Azure, com o objetivo de conhecer a interface e entender como a plataforma é organizada.
 
